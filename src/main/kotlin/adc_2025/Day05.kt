@@ -1,3 +1,5 @@
+package adc_2025
+
 fun main() {
 
     fun part1(inputs: List<String>): Int {

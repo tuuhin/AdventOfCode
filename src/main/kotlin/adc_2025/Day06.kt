@@ -1,3 +1,5 @@
+package adc_2025
+
 fun main() {
 
     fun performOperations(numbers: List<Long>, op: List<Char>): Long {

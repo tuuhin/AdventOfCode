@@ -1,3 +1,5 @@
+package adc_2025
+
 fun main() {
     fun part1(input: List<String>): Int {
         var position = 50

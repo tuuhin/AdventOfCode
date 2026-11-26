@@ -1,3 +1,5 @@
+package adc_2025
+
 fun main() {
 
     fun computePart1(start: String, end: String): Set<Long> {
