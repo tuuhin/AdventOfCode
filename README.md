@@ -1,25 +1,19 @@
-# ADC_2025
+# ADC
 
-Welcome to the Advent of Code[^aoc] Kotlin project created by [tuuhin][github] using the [Advent of Code Kotlin Template][template] delivered by JetBrains.
+Kotlin solutions for [Advent of Code][aoc], organized by year. Each year's directory contains its
+puzzle solutions in files named `DayXX.kt`.
 
-In this repository, tuuhin is about to provide solutions for the puzzles using [Kotlin][kotlin] language.
+This project was created from the [Advent of Code Kotlin Template][template] by JetBrains.
 
-If you're stuck with Kotlin-specific questions or anything related to this template, check out the following resources:
+## Solutions by year
 
-- [Kotlin docs][docs]
-- [Kotlin Slack][slack]
-- Template [issue tracker][issues]
+- [2025 solutions](src/main/kotlin/adc_2025/)
+- [2026 solutions](src/main/kotlin/adc_2026/)
 
+For Kotlin language resources, see the [Kotlin documentation][docs] and [Kotlin Slack][slack].
 
-[^aoc]:
-    [Advent of Code][aoc] – An annual event of Christmas-oriented programming challenges started December 2015.
-    Every year since then, beginning on the first day of December, a programming puzzle is published every day for twenty-five days.
-    You can solve the puzzle and provide an answer using the language of your choice.
 
 [aoc]: https://adventofcode.com
-[docs]: https://kotlinlang.org/docs/home.html
-[github]: https://github.com/tuuhin
-[issues]: https://github.com/kotlin-hands-on/advent-of-code-kotlin-template/issues
-[kotlin]: https://kotlinlang.org
-[slack]: https://surveys.jetbrains.com/s3/kotlin-slack-sign-up
 [template]: https://github.com/kotlin-hands-on/advent-of-code-kotlin-template
+[docs]: https://kotlinlang.org/docs/home.html
+[slack]: https://surveys.jetbrains.com/s3/kotlin-slack-sign-up
