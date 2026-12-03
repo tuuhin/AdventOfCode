@@ -6,3 +6,6 @@ settings:
   jvm:
     jdk:
       version: 25
+
+dependencies:
+  - org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0
